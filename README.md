@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Prakhar Jain 👋
 
-<!--
-**prakharjain17/prakharjain17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student
+🚀 Hackathon Enthusiast | Problem Solver | Tech Explorer
+💻 Passionate about building and learning new things
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+
+* C Programming
+* Python
+* HTML & CSS
+* Git & GitHub
+* Problem Solving
+
+
+## 🌱 Currently Learning
+
+* Data Structures & Algorithms
+* Web Development
+* Open Source Contribution
+
+
+## 🏆 Hackathons
+
+* LNM Hacks 2026 (Participant)
+
+
+## 📌 Goals
+
+* Become a skilled software developer
+* Build impactful real-world projects
+* Crack top tech placements
+
+
+## 📫 Connect With Me
+
+* GitHub: [https://github.com/prakharjain17](https://github.com/prakharjain17)
+
+
+⭐ *Always learning. Always building.*
+
